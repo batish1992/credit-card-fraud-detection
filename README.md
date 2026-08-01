@@ -69,7 +69,7 @@ presentation/ → Final presentation deck
 | Precision (Fraud) | 0.85 |
 | Recall (Fraud) | 0.79 |
 | F1 (Fraud) | 0.82 |
-| Avg. inference latency | 39.36 ms |
+| Avg. inference latency | 44.06 ms |
 
 ## Final Model Selection
 
