@@ -1,0 +1,11 @@
+# Raw dataset (download separately, see README)
+data/*.csv
+data/processed/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment
+.env
+venv/
